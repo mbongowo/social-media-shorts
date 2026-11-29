@@ -6544,5 +6544,254 @@
       "rotate": [-10, -6]
     },
     "credit": "Cartography: Natural Earth"
+  },
+  "caspiansea": {
+    "theme": "MAPS & CARTOGRAPHY",
+    "accent": "#F6B93B",
+    "hook": "The world's largest lake touches no ocean at all.",
+    "hookMap": {
+      "projection": "ortho",
+      "accent": "#F6B93B",
+      "highlight": ["Russia", "Kazakhstan", "Turkmenistan", "Iran", "Azerbaijan"],
+      "rotate": [-51, -42]
+    },
+    "scenes": [
+      {
+        "caption": "The Caspian Sea covers roughly 371,000 square kilometres, more than any other lake on Earth.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#F6B93B",
+          "highlight": ["Russia", "Kazakhstan", "Turkmenistan", "Iran", "Azerbaijan"]
+        }
+      },
+      {
+        "caption": "It has no outlet to any ocean, so water leaves only by evaporation, which is why it is salty.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "highlight": ["Russia", "Kazakhstan", "Turkmenistan", "Iran", "Azerbaijan"],
+          "rotate": [-51, -42]
+        }
+      },
+      {
+        "caption": "Plate tectonics sealed it off from the ocean around 5.5 million years ago, and it still holds about 40 percent of all the water held in lakes worldwide.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#F6B93B",
+          "highlight": ["Russia", "Kazakhstan", "Turkmenistan", "Iran", "Azerbaijan"]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#F6B93B",
+      "highlight": ["Russia", "Kazakhstan", "Turkmenistan", "Iran", "Azerbaijan"],
+      "rotate": [-51, -42]
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "tandemx": {
+    "theme": "SATELLITES & REMOTE SENSING",
+    "accent": "#4aa8ff",
+    "hook": "Two satellites fly a few hundred metres apart to map the height of nearly every piece of land on Earth.",
+    "hookImg": {
+      "wv": {
+        "bbox": "8,2.1,36,17.9",
+        "date": "2024-07-01"
+      }
+    },
+    "scenes": [
+      {
+        "caption": "TanDEM-X and TerraSAR-X are two German radar satellites that fly in close formation, only a few hundred metres apart.",
+        "image": {
+          "wv": {
+            "bbox": "8,2.1,36,17.9",
+            "date": "2024-07-01"
+          }
+        }
+      },
+      {
+        "caption": "By comparing the radar echoes each satellite receives from the same ground at the same instant, the pair measures elevation to within about ten metres almost everywhere on land.",
+        "image": {
+          "nasa": "synthetic aperture radar earth"
+        }
+      },
+      {
+        "caption": "Together they built WorldDEM, the first elevation model this detailed to cover nearly the whole planet.",
+        "image": {
+          "wv": {
+            "bbox": "18,28.5,34,37.5",
+            "date": "2024-07-01"
+          }
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "wv": {
+        "bbox": "8,2.1,36,17.9",
+        "date": "2024-07-01"
+      }
+    },
+    "credit": "Imagery: NASA Worldview"
+  },
+  "tile2vec": {
+    "theme": "GEOAI",
+    "accent": "#39d98a",
+    "hook": "An AI learned to understand satellite images without a single human label.",
+    "hookImg": {
+      "wv": {
+        "bbox": "25,28.5,33,33.0",
+        "date": "2024-08-01"
+      }
+    },
+    "scenes": [
+      {
+        "caption": "Most AI models need thousands of hand-labelled examples before they can read a satellite image.",
+        "image": {
+          "wv": {
+            "bbox": "25,28.5,33,33.0",
+            "date": "2024-08-01"
+          }
+        }
+      },
+      {
+        "caption": "In 2019, researchers published Tile2Vec, which instead trains on pairs of image tiles, treating nearby tiles as alike and distant ones as different, with no labels at all.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      },
+      {
+        "caption": "The features it learns on its own sort farmland, forest and cities apart almost as well as a model trained with labels, just from the geography of the images themselves.",
+        "image": {
+          "wv": {
+            "bbox": "25,28.5,33,33.0",
+            "date": "2024-07-01"
+          }
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "wv": {
+        "bbox": "25,28.5,33,33.0",
+        "date": "2024-08-01"
+      }
+    },
+    "credit": "Imagery: NASA Worldview"
+  },
+  "mapkurator": {
+    "theme": "GEOAI",
+    "accent": "#39d98a",
+    "hook": "AI can now read the place names off a map that is a hundred years old.",
+    "hookImg": {
+      "commons": "antique map"
+    },
+    "scenes": [
+      {
+        "caption": "Libraries hold millions of scanned historical maps, but the place names printed on them were never typed into any database.",
+        "image": {
+          "commons": "antique map"
+        }
+      },
+      {
+        "caption": "A pipeline called mapKurator runs text detection and handwriting recognition across each scan, then links every name it finds to a real place on Earth.",
+        "image": {
+          "commons": "antique map"
+        }
+      },
+      {
+        "caption": "Built at the University of Minnesota, it has already turned more than 100 million place names from old map scans into searchable data.",
+        "image": {
+          "commons": "antique map"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "commons": "antique map"
+    },
+    "credit": "Imagery: Wikimedia Commons (public domain)"
+  },
+  "dbscan": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "One algorithm finds a cluster on a map without ever being told how many clusters to look for.",
+    "hookMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "scenes": [
+      {
+        "caption": "Published in 1996, DBSCAN groups points by how densely they are packed together, not by a number of groups you set in advance.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "It can trace clusters shaped like rivers or crescents that a method like k-means would slice into pieces, and it labels sparse points as noise instead of forcing them into a group.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "That makes it a standard tool for mapping disease outbreaks and crime hotspots, anywhere real clusters refuse to come in neat circles.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [-20, -10]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-20, -10]
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "gwr": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "The same statistical model can give you a different answer depending on which city block you ask it about.",
+    "hookMap": {
+      "projection": "equalEarth",
+      "accent": "#8b7cff"
+    },
+    "scenes": [
+      {
+        "caption": "Ordinary regression assumes one fixed relationship holds everywhere on the map.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "Geographically weighted regression, developed in the 1990s, instead fits a separate local model centred on every point, giving nearby data more weight than distant data.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "That can reveal, for example, that income predicts health in one neighbourhood very differently than in another, a pattern a single average model would hide completely.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [-20, -10]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-20, -10]
+    },
+    "credit": "Cartography: Natural Earth"
   }
 }
