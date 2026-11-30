@@ -1181,5 +1181,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/MethaneFromSpace_cover.jpg",
     "source_doi": "10.1126/science.abj4351",
     "source_url": "https://www.science.org/doi/10.1126/science.abj4351"
+  },
+  {
+    "id": "cluster-or-chance",
+    "theme": "Geospatial Data Science",
+    "title": "This formula tells if a map cluster is real or luck #shorts",
+    "description": "Kulldorff's spatial scan statistic slides circles of every size across a map and tests the best one against 999 random maps before calling it a real cluster. #GeospatialDataScience #SpatialStatistics #DataScience #Shorts",
+    "tags": [
+      "spatial statistics",
+      "scan statistic",
+      "cluster detection",
+      "geospatial data science",
+      "epidemiology",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/ClusterOrChance.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/ClusterOrChance_cover.jpg",
+    "source_doi": "10.1080/03610929708831995",
+    "source_url": "https://doi.org/10.1080/03610929708831995"
   }
 ]
