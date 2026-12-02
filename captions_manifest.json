@@ -1199,5 +1199,22 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/ClusterOrChance_cover.jpg",
     "source_doi": "10.1080/03610929708831995",
     "source_url": "https://doi.org/10.1080/03610929708831995"
+  },
+  {
+    "id": "ungauged-flood",
+    "theme": "GeoAI",
+    "title": "This river has no gauge, but AI predicts its flood 5 days out #shorts",
+    "description": "Google's AI forecasts extreme floods in rivers with zero stream gauges, as reliably as today's same-day warning, 5 days ahead. #GeoAI #FloodForecasting #RemoteSensing #Shorts",
+    "tags": [
+      "GeoAI",
+      "flood forecasting",
+      "remote sensing",
+      "hydrology",
+      "machine learning"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/UngaugedFlood.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/UngaugedFlood_cover.jpg",
+    "source_doi": "10.1038/s41586-024-07145-1",
+    "source_url": "https://www.nature.com/articles/s41586-024-07145-1"
   }
 ]
