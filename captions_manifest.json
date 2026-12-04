@@ -1216,5 +1216,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/UngaugedFlood_cover.jpg",
     "source_doi": "10.1038/s41586-024-07145-1",
     "source_url": "https://www.nature.com/articles/s41586-024-07145-1"
+  },
+  {
+    "id": "utm-zone-stretch",
+    "theme": "Maps & Cartography",
+    "title": "Your map grid is quietly stretching distance #shorts",
+    "description": "UTM zones scale real ground distance by 0.9996 to 1.0010 to fit a flat grid, so a true 10 km line near a zone equator edge can read about 10 m long on the map. #Cartography #GIS #Maps #Shorts",
+    "tags": [
+      "cartography",
+      "gis",
+      "UTM",
+      "geodesy",
+      "map projections",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/UTMZoneStretch.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/UTMZoneStretch_cover.jpg",
+    "source_doi": "10.3133/pp1395",
+    "source_url": "https://pubs.usgs.gov/publication/pp1395"
   }
 ]
