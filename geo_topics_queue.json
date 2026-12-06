@@ -6793,5 +6793,241 @@
       "rotate": [-20, -10]
     },
     "credit": "Cartography: Natural Earth"
+  },
+  "coastparadox": {
+    "theme": "MAPS & CARTOGRAPHY",
+    "accent": "#F6B93B",
+    "hook": "Norway's coastline does not have one official length. It depends on your ruler.",
+    "hookMap": {
+      "projection": "equalEarth",
+      "accent": "#F6B93B",
+      "highlight": ["Norway"],
+      "fit": "Norway"
+    },
+    "scenes": [
+      {
+        "caption": "Mapped at a coarse scale, Norway's coastline measures about twenty five thousand kilometres, fjords included.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#F6B93B",
+          "highlight": ["Norway"],
+          "fit": "Norway"
+        }
+      },
+      {
+        "caption": "Measure every inlet at a finer scale, and that same coastline stretches past eighty thousand kilometres.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "highlight": ["Norway"],
+          "rotate": [-9, -61]
+        }
+      },
+      {
+        "caption": "Mathematician Benoit Mandelbrot showed in 1967 why a coastline's length grows with every finer ruler you use.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#F6B93B",
+          "highlight": ["Norway"]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "equalEarth",
+      "accent": "#F6B93B",
+      "highlight": ["Norway"],
+      "fit": "Norway"
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "coalfire": {
+    "theme": "SATELLITES & REMOTE SENSING",
+    "accent": "#4aa8ff",
+    "hook": "A coal fire that started in 1916 is still burning underground, and only satellites can track it.",
+    "hookImg": {
+      "commons": "Jharia coalfield fire"
+    },
+    "scenes": [
+      {
+        "caption": "In the Jharia coalfield in India, fires that began underground in 1916 have never fully gone out.",
+        "image": {
+          "commons": "Jharia coalfield fire"
+        }
+      },
+      {
+        "caption": "Landsat's thermal bands have mapped the active burn at roughly eight square kilometres, a signature invisible to the eye.",
+        "image": {
+          "wv": {
+            "bbox": "25,28.5,33,33.0",
+            "date": "2024-08-01"
+          }
+        }
+      },
+      {
+        "caption": "A century on, the coal that once fuelled an empire is still quietly burning away underground.",
+        "image": {
+          "commons": "Jharia coal mine India aerial"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "commons": "Jharia coalfield fire"
+    },
+    "credit": "Imagery: Wikimedia Commons (public domain) / NASA"
+  },
+  "platedrift": {
+    "theme": "SATELLITES & REMOTE SENSING",
+    "accent": "#4aa8ff",
+    "hook": "Right now, the continents are drifting about as fast as your fingernails grow.",
+    "hookImg": {
+      "nasa": "blue marble earth"
+    },
+    "scenes": [
+      {
+        "caption": "GPS ground stations track the exact position of each continent, year after year, to a fraction of a millimetre.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      },
+      {
+        "caption": "Most tectonic plates creep a few centimetres a year, close to the rate a human fingernail grows.",
+        "image": {
+          "wv": {
+            "bbox": "8,2.1,36,17.9",
+            "date": "2024-06-15"
+          }
+        }
+      },
+      {
+        "caption": "Add that up across millions of years, and a few centimetres a year is enough to open and close whole oceans.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "nasa": "blue marble earth"
+    },
+    "credit": "Imagery: NASA"
+  },
+  "fishingai": {
+    "theme": "GEOAI",
+    "accent": "#39d98a",
+    "hook": "One AI model watched 22 billion ship signals and found that industrial fishing touches more than half the ocean.",
+    "hookImg": {
+      "nasa": "blue marble earth"
+    },
+    "scenes": [
+      {
+        "caption": "Between 2012 and 2016, researchers gathered 22 billion position signals broadcast by ships worldwide.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      },
+      {
+        "caption": "A machine learning model sorted that firehose of signals to pick out over 70,000 industrial fishing vessels from cargo ships and tankers.",
+        "image": {
+          "wv": {
+            "bbox": "19.16,-80.5,29.83,-74.5",
+            "date": "2024-07-01"
+          }
+        }
+      },
+      {
+        "caption": "The result: industrial fishing reaches more than 55 percent of the ocean's surface, four times the area farming covers on land.",
+        "image": {
+          "nasa": "earth at night black marble"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "nasa": "blue marble earth"
+    },
+    "credit": "Imagery: NASA"
+  },
+  "mapmatch": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "Your GPS dot is never exactly on the road, and one algorithm quietly fixes that, every second.",
+    "hookMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "scenes": [
+      {
+        "caption": "Raw GPS points drift off the real road by metres, especially near tunnels, tall buildings and bridges.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "Map matching treats the real road network as a hidden truth and uses a Hidden Markov Model to find the most likely path through it.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "That is why the blue dot on your navigation app snaps onto the street instead of drifting into a building.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [-10, -6]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-10, -6]
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "flowaccum": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "One algorithm traces where every single drop of rain on a map will end up, before it ever falls.",
+    "hookMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-10, -6]
+    },
+    "scenes": [
+      {
+        "caption": "A digital elevation model breaks the land into a grid of tiny squares, each one carrying a height.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [-10, -6]
+        }
+      },
+      {
+        "caption": "At every square, a 1984 algorithm points water toward whichever of its eight neighbours sits lowest.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "Follow those arrows everywhere, and entire river networks and watershed boundaries fall out of the math.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-10, -6]
+    },
+    "credit": "Cartography: Natural Earth"
   }
 }
