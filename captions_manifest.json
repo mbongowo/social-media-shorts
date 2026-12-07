@@ -1234,5 +1234,22 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/UTMZoneStretch_cover.jpg",
     "source_doi": "10.3133/pp1395",
     "source_url": "https://pubs.usgs.gov/publication/pp1395"
+  },
+  {
+    "id": "smap-soil-check",
+    "theme": "Remote Sensing explained",
+    "title": "A satellite can feel how wet your soil is #shorts",
+    "description": "SMAP's L-band radiometer reads soil moisture from 685 km up with no probe in the ground, matching field truth within 0.038 m3/m3 of its 0.040 target, every 2 to 3 days worldwide. #RemoteSensing #SMAP #SoilMoisture #Shorts",
+    "tags": [
+      "remote sensing",
+      "SMAP",
+      "soil moisture",
+      "satellite",
+      "microwave radiometry"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/SMAPSoilCheck.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/SMAPSoilCheck_cover.jpg",
+    "source_doi": "10.1109/TGRS.2016.2561938",
+    "source_url": "https://ieeexplore.ieee.org/document/7478653"
   }
 ]
