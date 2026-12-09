@@ -1251,5 +1251,22 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/SMAPSoilCheck_cover.jpg",
     "source_doi": "10.1109/TGRS.2016.2561938",
     "source_url": "https://ieeexplore.ieee.org/document/7478653"
+  },
+  {
+    "id": "ripley-k-scale",
+    "theme": "Geospatial Data Science",
+    "title": "This map is clustered AND random at the same time #shorts",
+    "description": "Ripley's K function tests point clustering at every distance at once. Under pure randomness K(r)=pi*r^2 exactly, so the same points can cluster at one scale and spread out at another. #GeoAI #SpatialStatistics #DataScience #Shorts",
+    "tags": [
+      "geospatial data science",
+      "spatial statistics",
+      "point pattern analysis",
+      "clustering",
+      "GIS"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/RipleyKScale.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/RipleyKScale_cover.jpg",
+    "source_doi": "10.2307/3212829",
+    "source_url": "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/secondorder-analysis-of-stationary-point-processes/63ECBD08B25F19C844C8FEC5B88C5266"
   }
 ]
