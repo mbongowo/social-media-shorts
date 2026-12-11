@@ -1268,5 +1268,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/RipleyKScale_cover.jpg",
     "source_doi": "10.2307/3212829",
     "source_url": "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/secondorder-analysis-of-stationary-point-processes/63ECBD08B25F19C844C8FEC5B88C5266"
+  },
+  {
+    "id": "sahara-tree-count",
+    "theme": "GeoAI",
+    "title": "An AI counted 1.8 billion individual trees in the Sahara #shorts",
+    "description": "A deep learning model mapped individual tree crowns across 1.3 million km2 of the West African Sahara, Sahel and sub-humid zone, finding over 1.8 billion trees in land once assumed nearly bare. #GeoAI #RemoteSensing #DeepLearning #Shorts",
+    "tags": [
+      "GeoAI",
+      "deep learning",
+      "remote sensing",
+      "Sahara",
+      "satellite imagery",
+      "tree cover"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/SaharaTreeCount.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/SaharaTreeCount_cover.jpg",
+    "source_doi": "10.1038/s41586-020-2824-5",
+    "source_url": "https://www.nature.com/articles/s41586-020-2824-5"
   }
 ]
