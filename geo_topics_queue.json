@@ -7029,5 +7029,238 @@
       "rotate": [-10, -6]
     },
     "credit": "Cartography: Natural Earth"
+  },
+  "dymaxion": {
+    "theme": "MAPS & CARTOGRAPHY",
+    "accent": "#F6B93B",
+    "hook": "One world map was designed to be cut out with scissors and folded into a globe.",
+    "hookMap": {
+      "projection": "ortho",
+      "accent": "#F6B93B",
+      "rotate": [-30, 20]
+    },
+    "scenes": [
+      {
+        "caption": "In 1943 the inventor Buckminster Fuller unfolded the Earth onto a flat shape with twenty triangular faces.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [-30, 20]
+        }
+      },
+      {
+        "caption": "Cut along those triangle edges and the continents keep almost their true size, instead of stretching near the poles.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#F6B93B"
+        }
+      },
+      {
+        "caption": "Fold the triangles back up and you get a real globe made of flat paper, no projection needed at all.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [60, -15]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#F6B93B",
+      "rotate": [-30, 20]
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "tissot": {
+    "theme": "MAPS & CARTOGRAPHY",
+    "accent": "#F6B93B",
+    "hook": "Cartographers prove exactly how much a map lies by drawing circles on it.",
+    "hookMap": {
+      "projection": "mercator",
+      "accent": "#F6B93B"
+    },
+    "scenes": [
+      {
+        "caption": "In 1881 the French mathematician Nicolas Tissot proposed drawing identical small circles all across a projection.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#F6B93B"
+        }
+      },
+      {
+        "caption": "Where a circle stays round, the map is accurate there. Where it stretches into an ellipse, that spot is distorted.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [0, -60]
+        }
+      },
+      {
+        "caption": "On the Mercator map those circles balloon into giant ellipses near the poles, proof that the distortion is a measurement, not a feeling.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#F6B93B"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "mercator",
+      "accent": "#F6B93B"
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "whalesfromspace": {
+    "theme": "SATELLITES & REMOTE SENSING",
+    "accent": "#4aa8ff",
+    "hook": "Scientists once counted an entire whale population from space without a single boat on the water.",
+    "hookImg": {
+      "commons": "southern right whale aerial photograph"
+    },
+    "scenes": [
+      {
+        "caption": "In 2014 researchers scanned a very high resolution satellite photo of a bay off Argentina, patch by patch.",
+        "image": {
+          "wv": {
+            "bbox": "19.16,-80.5,29.83,-74.5",
+            "date": "2024-07-01"
+          }
+        }
+      },
+      {
+        "caption": "They picked out pale, whale shaped marks on the sea surface and matched them to southern right whales known to gather there.",
+        "image": {
+          "commons": "southern right whale surface aerial"
+        }
+      },
+      {
+        "caption": "The study, published in the journal PLOS ONE, showed a single satellite pass could survey a population that normally takes boats weeks to count.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "commons": "southern right whale aerial photograph"
+    },
+    "credit": "Imagery: NASA / Wikimedia Commons (public domain)"
+  },
+  "worldsettlement": {
+    "theme": "GEOAI",
+    "accent": "#39d98a",
+    "hook": "One AI model drew the first accurate map of exactly where humans have built, across the entire planet.",
+    "hookImg": {
+      "nasa": "earth at night black marble"
+    },
+    "scenes": [
+      {
+        "caption": "Night lights only show where electricity glows, missing huge stretches of daytime only settlement.",
+        "image": {
+          "nasa": "earth at night black marble"
+        }
+      },
+      {
+        "caption": "In 2020 researchers trained a model on Sentinel-1 radar and Sentinel-2 optical images to flag built up pixels directly instead.",
+        "image": {
+          "wv": {
+            "bbox": "25,28.5,33,33.0",
+            "date": "2024-08-01"
+          }
+        }
+      },
+      {
+        "caption": "The result, published in Nature Communications, mapped human settlement at 10 metre resolution across nearly every scrap of land on Earth.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "nasa": "earth at night black marble"
+    },
+    "credit": "Imagery: NASA"
+  },
+  "osmvolunteers": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "The base map inside thousands of apps was drawn for free by total strangers.",
+    "hookMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "scenes": [
+      {
+        "caption": "OpenStreetMap started in 2004 as a project to let anyone trace roads and buildings onto one shared map.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "Millions of volunteer editors have since added streets, trails and shops that commercial maps never bothered to survey.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "After the 2010 Haiti earthquake, volunteers mapped the damaged capital in days, faster than any single official agency could.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [72, -18]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "decimaldegrees": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "One extra decimal in a coordinate can shrink your location from a city block down to a single doorstep.",
+    "hookMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-10, -6]
+    },
+    "scenes": [
+      {
+        "caption": "A whole degree of latitude spans about 111 kilometres, roughly the width of a small country.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "Drop two decimal places and that circle shrinks to about one kilometre. Drop four and it shrinks to about 11 metres.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "That is why one rounded coordinate in a dataset can quietly move a building onto the wrong street.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [-10, -6]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#8b7cff",
+      "rotate": [-10, -6]
+    },
+    "credit": "Cartography: Natural Earth"
   }
 }
