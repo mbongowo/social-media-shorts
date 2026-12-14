@@ -1286,5 +1286,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/SaharaTreeCount_cover.jpg",
     "source_doi": "10.1038/s41586-020-2824-5",
     "source_url": "https://www.nature.com/articles/s41586-020-2824-5"
+  },
+  {
+    "id": "pole-of-inaccessibility",
+    "theme": "Maps & Cartography",
+    "title": "Earth's most remote point was mismeasured for decades #shorts",
+    "description": "A 2007 peer-reviewed recalculation found Earth's most landlocked point, the Eurasian pole of inaccessibility, sits 2,510 km from the sea, not the long-cited 2,645 km, because older maps left out the Gulf of Ob. #geography #maps #gis #Shorts",
+    "tags": [
+      "geography",
+      "cartography",
+      "maps",
+      "GIS",
+      "geospatial",
+      "earthscience"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/PoleOfInaccessibility.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/PoleOfInaccessibility_cover.jpg",
+    "source_doi": "10.1080/14702540801897809",
+    "source_url": "https://doi.org/10.1080/14702540801897809"
   }
 ]
