@@ -1304,5 +1304,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/PoleOfInaccessibility_cover.jpg",
     "source_doi": "10.1080/14702540801897809",
     "source_url": "https://doi.org/10.1080/14702540801897809"
+  },
+  {
+    "id": "tandem-x-accuracy",
+    "theme": "Remote Sensing explained",
+    "title": "A satellite mission promised 10m accuracy. It beat that 5x over #shorts",
+    "description": "Two radar satellites fly in close formation and measure Earth's elevation from two positions at once, checked against 3 million GPS points worldwide. #RemoteSensing #SAR #Satellites #Shorts",
+    "tags": [
+      "remote sensing",
+      "SAR interferometry",
+      "digital elevation model",
+      "satellites",
+      "geodesy",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/TanDEMXAccuracy.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/TanDEMXAccuracy_cover.jpg",
+    "source_doi": "10.1016/j.isprsjprs.2018.02.017",
+    "source_url": "https://elib.dlr.de/120420/"
   }
 ]
