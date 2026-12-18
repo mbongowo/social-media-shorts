@@ -1322,5 +1322,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/TanDEMXAccuracy_cover.jpg",
     "source_doi": "10.1016/j.isprsjprs.2018.02.017",
     "source_url": "https://elib.dlr.de/120420/"
+  },
+  {
+    "id": "district-outlier",
+    "theme": "Geospatial Data Science",
+    "title": "A district's shape can prove a map was rigged #shorts",
+    "description": "A statistical test redrew a US congressional map thousands of times, keeping every version legal and compact, and found the real map was more skewed than 99,999 out of 100,000 alternatives. #Geospatial #DataScience #Gerrymandering #Shorts",
+    "tags": [
+      "geospatial data science",
+      "gerrymandering",
+      "redistricting",
+      "markov chain monte carlo",
+      "statistics",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/DistrictOutlier.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/DistrictOutlier_cover.jpg",
+    "source_doi": "10.1073/pnas.1617540114",
+    "source_url": "https://doi.org/10.1073/pnas.1617540114"
   }
 ]
