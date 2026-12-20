@@ -7262,5 +7262,246 @@
       "rotate": [-10, -6]
     },
     "credit": "Cartography: Natural Earth"
+  },
+  "equalearth": {
+    "theme": "MAPS & CARTOGRAPHY",
+    "accent": "#F6B93B",
+    "hook": "In 2018, cartographers built a brand new world map projection because both existing options were flawed in opposite ways.",
+    "hookMap": {
+      "projection": "equalEarth",
+      "accent": "#F6B93B"
+    },
+    "scenes": [
+      {
+        "caption": "The Robinson projection was the classroom favorite because it looks natural, but it is not equal area, so it still shrinks and inflates different countries by different amounts.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#F6B93B"
+        }
+      },
+      {
+        "caption": "The Gall-Peters projection fixed that by keeping every country's true area, but it stretches shapes so much that cartographers have criticized how unnatural countries look on it for decades.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [20, 10]
+        }
+      },
+      {
+        "caption": "In 2018, Bojan Savric, Tom Patterson and Bernhard Jenny published the Equal Earth projection, blending two older projections so the map keeps true area while still looking like the world people were used to seeing.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#F6B93B"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "equalEarth",
+      "accent": "#F6B93B"
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "gtseverest": {
+    "theme": "MAPS & CARTOGRAPHY",
+    "accent": "#F6B93B",
+    "hook": "In 1856, surveyors announced the height of the world's tallest mountain without a single person having climbed it.",
+    "hookMap": {
+      "projection": "ortho",
+      "accent": "#F6B93B",
+      "rotate": [84, 28]
+    },
+    "scenes": [
+      {
+        "caption": "The Great Trigonometric Survey of India spent decades measuring one precise baseline, then used a chain of triangles to calculate distances and heights across the entire subcontinent.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [78, 22]
+        }
+      },
+      {
+        "caption": "From stations far out on the plains, surveyors aimed instruments at a distant peak called Station XV and measured its angle above the horizon from several known points at once.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [84, 28]
+        }
+      },
+      {
+        "caption": "Chief computer Radhanath Sikdar's calculations, announced by surveyor general Andrew Waugh in 1856, gave Station XV a height of 29,002 feet, the tallest ever measured, and the peak was later named Everest.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#F6B93B",
+          "rotate": [84, 28],
+          "highlight": ["Nepal"]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "ortho",
+      "accent": "#F6B93B",
+      "rotate": [84, 28],
+      "highlight": ["Nepal"]
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "aeoluswind": {
+    "theme": "SATELLITES & REMOTE SENSING",
+    "accent": "#4aa8ff",
+    "hook": "One satellite was the first spacecraft ever built to measure wind speed directly from orbit, using a laser.",
+    "hookImg": {
+      "nasa": "hurricane from space"
+    },
+    "scenes": [
+      {
+        "caption": "Before ESA's Aeolus launched in 2018, weather models had almost no direct wind measurements across most of the atmosphere, only estimates pieced together from satellite images and scattered balloons.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      },
+      {
+        "caption": "Aeolus carried an instrument called ALADIN, which fired an ultraviolet laser into the sky and measured the tiny shift in the light that bounced back off air molecules and dust to calculate wind speed directly.",
+        "image": {
+          "nasa": "hurricane from space"
+        }
+      },
+      {
+        "caption": "Weather centers that folded Aeolus data into their forecast models confirmed a measurable improvement in global forecast accuracy, the first time a satellite had measured wind this way.",
+        "image": {
+          "nasa": "hurricane from space"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "nasa": "hurricane from space"
+    },
+    "credit": "Imagery: NASA"
+  },
+  "locustai": {
+    "theme": "GEOAI",
+    "accent": "#39d98a",
+    "hook": "A machine learning model can flag exactly where a locust swarm will hatch, months before it ever takes flight.",
+    "hookImg": {
+      "wv": {
+        "bbox": "8,2.1,36,17.9",
+        "date": "2024-07-01"
+      }
+    },
+    "scenes": [
+      {
+        "caption": "Desert locusts start out as solitary insects breeding quietly in damp sand, invisible until the population explodes and swarms take to the air.",
+        "image": {
+          "wv": {
+            "bbox": "8,2.1,36,17.9",
+            "date": "2024-07-01"
+          }
+        }
+      },
+      {
+        "caption": "In a 2018 study, researchers trained two machine learning models on soil moisture data from ESA's satellites to learn exactly which ground conditions let locust eggs survive.",
+        "image": {
+          "nasa": "blue marble earth"
+        }
+      },
+      {
+        "caption": "Because damp sand shows up in satellite soil moisture data months before a swarm forms, the models could flag likely breeding grounds in advance, giving responders time to act before the locusts ever fly.",
+        "image": {
+          "wv": {
+            "bbox": "8,2.1,36,17.9",
+            "date": "2024-08-01"
+          }
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endImg": {
+      "wv": {
+        "bbox": "8,2.1,36,17.9",
+        "date": "2024-07-01"
+      }
+    },
+    "credit": "Imagery: NASA Worldview"
+  },
+  "braesstraffic": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "Adding a brand new road to a city can make every single commute slower, not faster.",
+    "hookMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "scenes": [
+      {
+        "caption": "In 1968, mathematician Dietrich Braess modeled a road network where every driver simply picked whichever route looked fastest to them at that moment.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [10, 51]
+        }
+      },
+      {
+        "caption": "When he added one more road meant to give everyone a shortcut, drivers all shifted onto it, and the extra traffic made the trip longer for every driver on the network, not shorter.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "The same effect has shown up in reverse in real cities: when New York closed 42nd Street for Earth Day in 1990, engineers braced for gridlock, but nearby traffic actually flowed better with the street shut.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [-74, 41]
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "credit": "Cartography: Natural Earth"
+  },
+  "isochronemap": {
+    "theme": "GEOSPATIAL DATA SCIENCE",
+    "accent": "#8b7cff",
+    "hook": "The map that shows everywhere you can drive in ten minutes is never a circle, and one 1959 algorithm is why.",
+    "hookMap": {
+      "projection": "mercator",
+      "accent": "#8b7cff"
+    },
+    "scenes": [
+      {
+        "caption": "A simple distance circle assumes every direction is equally fast to travel, but real streets, rivers and traffic lights make some directions much slower than others.",
+        "map": {
+          "projection": "mercator",
+          "accent": "#8b7cff"
+        }
+      },
+      {
+        "caption": "In 1959, Edsger Dijkstra published a method for finding the fastest route between two points on any network of connected lines, one of the most used algorithms in all of computing.",
+        "map": {
+          "projection": "ortho",
+          "accent": "#8b7cff",
+          "rotate": [5, 52]
+        }
+      },
+      {
+        "caption": "GIS software solves that same kind of shortest path problem outward from one point in every direction at once, then draws a boundary around everywhere reachable within a chosen number of minutes, the lumpy shape mapmakers call an isochrone.",
+        "map": {
+          "projection": "equalEarth",
+          "accent": "#8b7cff"
+        }
+      }
+    ],
+    "outro": "Follow for the science behind the map.",
+    "endMap": {
+      "projection": "equalEarth",
+      "accent": "#8b7cff"
+    },
+    "credit": "Cartography: Natural Earth"
   }
 }
