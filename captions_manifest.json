@@ -1340,5 +1340,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/DistrictOutlier_cover.jpg",
     "source_doi": "10.1073/pnas.1617540114",
     "source_url": "https://doi.org/10.1073/pnas.1617540114"
+  },
+  {
+    "id": "whale-from-space",
+    "theme": "GeoAI",
+    "title": "A camera in orbit just counted whales #shorts",
+    "description": "Two neural networks stacked in sequence found and counted whales in ordinary satellite photos, hitting 94% F1 on Google Earth images from ten whale hotspots. #GeoAI #SatelliteImagery #DeepLearning #Shorts",
+    "tags": [
+      "geoai",
+      "deep learning",
+      "satellite imagery",
+      "wildlife conservation",
+      "computer vision",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/WhaleFromSpace.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/WhaleFromSpace_cover.jpg",
+    "source_doi": "10.1038/s41598-019-50795-9",
+    "source_url": "https://www.nature.com/articles/s41598-019-50795-9"
   }
 ]
