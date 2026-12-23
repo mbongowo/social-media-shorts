@@ -1358,5 +1358,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/WhaleFromSpace_cover.jpg",
     "source_doi": "10.1038/s41598-019-50795-9",
     "source_url": "https://www.nature.com/articles/s41598-019-50795-9"
+  },
+  {
+    "id": "mercator-myth",
+    "theme": "Maps & Cartography",
+    "title": "Does Mercator warp how big you think countries are? Scientists checked #shorts",
+    "description": "A 2009 study had people estimate the size of 26 world regions and found their guesses tracked real land area, not the inflated size Mercator gives places far from the equator. #Cartography #Mercator #GeoAI #Shorts",
+    "tags": [
+      "cartography",
+      "map projections",
+      "mercator",
+      "cognitive map",
+      "geography",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/MercatorMyth.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/MercatorMyth_cover.jpg",
+    "source_doi": "10.1080/00045600802683734",
+    "source_url": "https://www.tandfonline.com/doi/abs/10.1080/00045600802683734"
   }
 ]
