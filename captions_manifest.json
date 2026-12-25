@@ -1376,5 +1376,23 @@
     "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/MercatorMyth_cover.jpg",
     "source_doi": "10.1080/00045600802683734",
     "source_url": "https://www.tandfonline.com/doi/abs/10.1080/00045600802683734"
+  },
+  {
+    "id": "gps-eavesdrop",
+    "theme": "Remote Sensing explained",
+    "title": "NASA satellites spy on hurricanes using reflected GPS signals #shorts",
+    "description": "NASA CYGNSS satellites carry no radar transmitter, they just listen to GPS signals reflecting off the ocean, and the scramble pattern reveals wind speed even inside a hurricane eyewall. #RemoteSensing #NASA #Hurricanes #Shorts",
+    "tags": [
+      "remote sensing",
+      "CYGNSS",
+      "GPS reflectometry",
+      "hurricanes",
+      "NASA satellites",
+      "shorts"
+    ],
+    "file": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/GPSEavesdrop.mp4",
+    "cover": "https://raw.githubusercontent.com/mbongowo/social-media-shorts/main/covers/GPSEavesdrop_cover.jpg",
+    "source_doi": "10.1038/s41598-018-27127-4",
+    "source_url": "https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/cygnss"
   }
 ]
